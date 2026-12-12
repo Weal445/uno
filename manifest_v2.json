@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "org.keal.betteruno",
+    "restype": "quick_app",
+    "name": "更好的UNO",
+    "description": "更好的UNO是一款专为小米穿戴设备设计的轻量卡牌游戏，熟悉的 UNO 玩法随时都能开局。\n支持人机 1 对 1 和 1 对 2 两种模式，想轻松练牌或挑战多位对手，都可以自由选择。\n也支持线下双人对战，两位玩家共用一块手环，分别查看和操作自己的手牌。\n牌面采用清晰醒目的四色设计，出牌、摸牌和选择颜色都能通过触控完成。\n无论是在休息间隙还是出门途中，都可以来一局节奏轻快的 UNO 对决。",
+    "preview": [
+      "media/14786.png",
+      "media/14783.png",
+      "media/14784.png",
+      "media/14791.png",
+      "media/14790.png"
+    ],
+    "icon": "media/14793.png",
+    "cover": "media/14792.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-方屏款.rpk",
+      "versionCode": 24
+    },
+    "xmrw5xring": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-方屏款.rpk",
+      "versionCode": 24
+    },
+    "xmrw6": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-方屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb10p": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-方屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb9p": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-方屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb9": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb11nfc": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb11": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb10nfc": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
+      "versionCode": 24
+    },
+    "xmb10": {
+      "version": "1.0.23",
+      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
+      "versionCode": 24
+    }
+  },
+  "ext": {}
+}
