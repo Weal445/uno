@@ -3,13 +3,12 @@
     "id": "org.keal.betteruno",
     "restype": "quick_app",
     "name": "更好的UNO",
-    "description": "更好的UNO是一款专为小米穿戴设备设计的轻量卡牌游戏，熟悉的 UNO 玩法随时都能开局。\n支持人机 1 对 1 和 1 对 2 两种模式，想轻松练牌或挑战多位对手，都可以自由选择。\n也支持线下双人对战，两位玩家共用一块手环，分别查看和操作自己的手牌。\n牌面采用清晰醒目的四色设计，出牌、摸牌和选择颜色都能通过触控完成。\n无论是在休息间隙还是出门途中，都可以来一局节奏轻快的 UNO 对决。",
+    "description": "修复胶囊手环概率无法退出的问题\n\n更新主页 放大牌面\n\n更好的UNO是一款专为小米穿戴设备设计的轻量卡牌游戏，熟悉的 UNO 玩法随时都能开局。\n支持人机 1 对 1 和 1 对 2 两种模式，想轻松练牌或挑战多位对手，都可以自由选择。\n也支持线下双人对战，两位玩家共用一块手环，分别查看和操作自己的手牌。\n牌面采用清晰醒目的四色设计，出牌、摸牌和选择颜色都能通过触控完成。\n无论是在休息间隙还是出门途中，都可以来一局节奏轻快的 UNO 对决。",
     "preview": [
-      "media/14786.png",
-      "media/14783.png",
-      "media/14784.png",
-      "media/14791.png",
-      "media/14790.png"
+      "media/15413.png",
+      "media/15410.png",
+      "media/15411.png",
+      "media/15442.png"
     ],
     "icon": "media/14793.png",
     "cover": "media/14792.png",
@@ -22,61 +21,61 @@
   },
   "links": [
     {
-      "title": "前往获取激活码",
+      "title": "前往爱发电",
       "url": "https://kealnb.cc",
-      "icon": "link"
+      "icon": "link-simple"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-方屏款.rpk",
-      "versionCode": 24
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-方屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
     },
     "xmrw5xring": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-方屏款.rpk",
-      "versionCode": 24
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-方屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
     },
     "xmrw6": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-方屏款.rpk",
-      "versionCode": 24
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-方屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
     },
     "xmb10p": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-方屏款.rpk",
-      "versionCode": 24
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-方屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
     },
     "xmb9p": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-方屏款.rpk",
-      "versionCode": 24
-    },
-    "xmb9": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
-      "versionCode": 24
-    },
-    "xmb11nfc": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
-      "versionCode": 24
-    },
-    "xmb11": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
-      "versionCode": 24
-    },
-    "xmb10nfc": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
-      "versionCode": 24
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-方屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
     },
     "xmb10": {
-      "version": "1.0.23",
-      "file_name": "downloads/更好的UNO-胶囊屏款.rpk",
-      "versionCode": 24
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-胶囊屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
+    },
+    "xmb10nfc": {
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-胶囊屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
+    },
+    "xmb11nfc": {
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-胶囊屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
+    },
+    "xmb11": {
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-胶囊屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
+    },
+    "xmb9": {
+      "version": "1.0.31",
+      "file_name": "downloads/更好的UNO-胶囊屏款-v1.0.31-自适应-测试签名 (1).rpk",
+      "versionCode": 32
     }
   },
   "ext": {}
